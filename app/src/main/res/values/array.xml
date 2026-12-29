@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="course">
+        <item> </item>
+        <item>(BSIT) Bachelor of Science in Information Technology</item>
+        <item>(BSA) Bachelor Of Science In Accountancy</item>
+        <item>(BSTM) Bachelor of Science in Tourism Management</item>
+        <item>(BSP) Bachelor of Science in Psychology</item>
+        <item>(BAC) Bachelor of Arts in Communication</item>
+        <item>(BAPS) Bachelor of Arts in Political Science</item>
+        <item>(BSCE) Bachelor of Science in Computer Engineering</item>
+        <item>(BSBA) Bachelor of Science in Business Administration</item>
+    </string-array>
+
+    <string-array name="strand">
+        <item> </item>
+        <item>Sciences, Technology, Engineering and Mathematics</item>
+        <item>Humanities and Social Sciences</item>
+        <item>Accountancy, Business, and Management</item>
+    </string-array>
+
+    <string-array name="year">
+        <item> </item>
+        <item>First Year</item>
+        <item>Second Year</item>
+        <item>Third Year</item>
+        <item>Fourth Year</item>
+    </string-array>
+
+    <string-array name="grade">
+        <item></item>
+        <item>Grade 11</item>
+        <item>Grade 12</item>
+    </string-array>
+
+</resources>
